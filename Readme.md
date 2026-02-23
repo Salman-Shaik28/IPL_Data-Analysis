@@ -1,0 +1,71 @@
+🏏 IPL Data Analysis Dashboard (2008–2025)
+📌 Project Overview
+
+This project provides a comprehensive analysis of the Indian Premier League (IPL) from 2008 to 2025. The dashboard delivers interactive insights into team performance, player achievements, season statistics, and overall tournament trends.
+
+The objective of this project is to transform raw IPL data into meaningful visual insights using data analysis and visualization techniques.
+
+🎯 Key Features
+
+📊 Season-wise performance analysis
+
+🏆 Orange Cap & Purple Cap winners
+
+🔥 Total 4’s and 6’s analysis
+
+📈 Match statistics & KPIs
+
+🏟️ Venue analysis
+
+📋 Points table insights
+
+📌 Interactive season selection filter
+
+📈 Insights Covered
+
+Total Matches Played
+
+Total Teams per Season
+
+Total Boundaries (4’s & 6’s)
+
+Total Centuries & Half Centuries
+
+Top Run Scorers (Orange Cap)
+
+Top Wicket Takers (Purple Cap)
+
+Most 4’s and 6’s in a Season
+
+Team Standings & Points Table Trends
+
+🛠️ Tools & Technologies Used
+
+Power BI (Data Visualization & Dashboard Creation)
+
+Power Query (Data Cleaning & Transformation)
+
+DAX (KPI & Calculated Measures)
+
+IPL Dataset (2008–2025)
+
+📂 Project Structure
+IPL-Data-Analysis/
+│
+├── Dataset/
+├── Dashboard.pbix
+├── Screenshots/
+└── README.md
+🚀 Purpose of the Project
+
+Strengthen data visualization skills
+
+Perform real-world sports data analysis
+
+Practice KPI creation and dashboard storytelling
+
+Derive insights from large datasets
+
+📌 Conclusion
+
+This project demonstrates how sports data can be analyzed to uncover trends, player dominance, and team performance patterns over multiple seasons. It reflects strong skills in data cleaning, KPI building, and interactive dashboard design.
