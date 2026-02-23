@@ -55,3 +55,6 @@ The goal of this project is to transform raw IPL data into meaningful visual ins
 ## 📌 Conclusion
 
 This project demonstrates how sports data can be analyzed to uncover trends, player dominance, and team performance patterns across multiple seasons. It showcases strong skills in data cleaning, KPI creation, and interactive dashboard design.
+
+<img width="1336" height="748" alt="image" src="https://github.com/user-attachments/assets/89afc34d-136f-409f-8d69-f8be59f7690d" />
+
